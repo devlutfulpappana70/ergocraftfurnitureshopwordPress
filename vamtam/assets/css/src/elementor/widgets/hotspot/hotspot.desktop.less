@@ -1,0 +1,74 @@
+// Hotspot - Desktop.
+.elementor-widget-hotspot {
+	// Base Theme Widget Styles.
+	&.vamtam-has-theme-widget-styles {
+
+		.vamtam-hotspot-tooltip {
+			display: flex;
+			align-items: center;
+			min-width: 300px;
+			min-height: 130px;
+			padding: 0;
+			flex-wrap: nowrap;
+
+			:is(.vamtam-tooltip-img, .vamtam-tooltip-text, .vamtam-tooltip-icon)  {
+				display: flex;
+				flex-direction: column;
+				justify-content: center;
+				align-items: center;
+				flex-wrap: nowrap;
+				flex: 1;
+			}
+
+			.vamtam-tooltip-img {
+				flex: 1.3;
+
+				img {
+					width: 100%;
+				}
+			}
+
+			.vamtam-tooltip-text {
+				flex:1;
+				text-align: left;
+				text-align: left;
+				align-items: flex-start;
+				padding-left: 20px;
+
+				p.vamtam-tt-title {
+					font-size: var( --e-global-typography-4a1dfcf-font-size );
+					font-family: var(--e-global-typography-4a1dfcf-font-family), Sans-serif;
+					font-size: var(--e-global-typography-4a1dfcf-font-size);
+					font-weight: var(--e-global-typography-4a1dfcf-font-weight);
+					text-transform: var(--e-global-typography-4a1dfcf-text-transform);
+					line-height: var(--e-global-typography-4a1dfcf-line-height);
+					letter-spacing: var( --e-global-typography-4a1dfcf-letter-spacing );
+				}
+
+				p.vamtam-tt-price {
+					font-size: var( --e-global-typography-d8e616c-font-size );
+					font-family: var(--e-global-typography-d8e616c-font-family), Sans-serif;
+					font-size: var(--e-global-typography-d8e616c-font-size);
+					font-weight: var(--e-global-typography-d8e616c-font-weight);
+					text-transform: var(--e-global-typography-d8e616c-text-transform);
+					line-height: var(--e-global-typography-d8e616c-line-height);
+					letter-spacing: var( --e-global-typography-d8e616c-letter-spacing );
+				}
+
+				p {
+					margin-bottom: 10px;
+				}
+
+				p:last-of-type {
+					margin-bottom: 0;
+				}
+			}
+
+			.vamtam-tooltip-icon {
+				flex: .7;
+				align-self: stretch;
+				color: #000;
+			}
+		}
+	}
+}
